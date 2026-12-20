@@ -1,0 +1,103 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+; Exported using pybv 0.8.1
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-2_ses-67soa400_task-p300_acq-soa400_run-0_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+;             <Size in data points>, <Channel number (0 = marker is related to all channels)>
+;             <Date (YYYYMMDDhhmmssuuuuuu)>
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=Stimulus,S  1,5403,1,0
+Mk2=Stimulus,S  2,5805,1,0
+Mk3=Stimulus,S  1,6206,1,0
+Mk4=Stimulus,S  1,6605,1,0
+Mk5=Stimulus,S  1,7005,1,0
+Mk6=Stimulus,S  1,7406,1,0
+Mk7=Stimulus,S  1,7807,1,0
+Mk8=Stimulus,S  2,8209,1,0
+Mk9=Stimulus,S  1,8608,1,0
+Mk10=Stimulus,S  1,9009,1,0
+Mk11=Stimulus,S  1,9409,1,0
+Mk12=Stimulus,S  1,9810,1,0
+Mk13=Stimulus,S  1,10210,1,0
+Mk14=Stimulus,S  2,10611,1,0
+Mk15=Stimulus,S  1,11012,1,0
+Mk16=Stimulus,S  1,11413,1,0
+Mk17=Stimulus,S  1,11813,1,0
+Mk18=Stimulus,S  1,12213,1,0
+Mk19=Stimulus,S  1,12614,1,0
+Mk20=Stimulus,S  2,13016,1,0
+Mk21=Stimulus,S  1,13417,1,0
+Mk22=Stimulus,S  1,13817,1,0
+Mk23=Stimulus,S  1,14218,1,0
+Mk24=Stimulus,S  1,14617,1,0
+Mk25=Stimulus,S  2,15018,1,0
+Mk26=Stimulus,S  1,15420,1,0
+Mk27=Stimulus,S  1,15821,1,0
+Mk28=Stimulus,S  1,16222,1,0
+Mk29=Stimulus,S  1,16622,1,0
+Mk30=Stimulus,S  1,17022,1,0
+Mk31=Stimulus,S  1,17423,1,0
+Mk32=Stimulus,S  2,17824,1,0
+Mk33=Stimulus,S  1,18224,1,0
+Mk34=Stimulus,S  1,18624,1,0
+Mk35=Stimulus,S  1,19024,1,0
+Mk36=Stimulus,S  1,19425,1,0
+Mk37=Stimulus,S  2,19826,1,0
+Mk38=Stimulus,S  1,20229,1,0
+Mk39=Stimulus,S  1,20629,1,0
+Mk40=Stimulus,S  1,21029,1,0
+Mk41=Stimulus,S  1,21429,1,0
+Mk42=Stimulus,S  1,21829,1,0
+Mk43=Stimulus,S  1,22229,1,0
+Mk44=Stimulus,S  1,22632,1,0
+Mk45=Stimulus,S  1,23032,1,0
+Mk46=Stimulus,S  1,23432,1,0
+Mk47=Stimulus,S  1,23832,1,0
+Mk48=Stimulus,S  2,24232,1,0
+Mk49=Stimulus,S  1,24633,1,0
+Mk50=Stimulus,S  1,25036,1,0
+Mk51=Stimulus,S  1,25437,1,0
+Mk52=Stimulus,S  2,25837,1,0
+Mk53=Stimulus,S  1,26238,1,0
+Mk54=Stimulus,S  1,26638,1,0
+Mk55=Stimulus,S  1,27038,1,0
+Mk56=Stimulus,S  1,27440,1,0
+Mk57=Stimulus,S  1,27840,1,0
+Mk58=Stimulus,S  2,28240,1,0
+Mk59=Stimulus,S  1,28641,1,0
+Mk60=Stimulus,S  1,29041,1,0
+Mk61=Stimulus,S  1,29442,1,0
+Mk62=Stimulus,S  2,29844,1,0
+Mk63=Stimulus,S  1,30245,1,0
+Mk64=Stimulus,S  1,30646,1,0
+Mk65=Stimulus,S  1,31046,1,0
+Mk66=Stimulus,S  1,31446,1,0
+Mk67=Stimulus,S  1,31847,1,0
+Mk68=Stimulus,S  2,32249,1,0
+Mk69=Stimulus,S  1,32650,1,0
+Mk70=Stimulus,S  1,33050,1,0
+Mk71=Stimulus,S  1,33451,1,0
+Mk72=Stimulus,S  1,33852,1,0
+Mk73=Stimulus,S  2,34252,1,0
+Mk74=Stimulus,S  1,34655,1,0
+Mk75=Stimulus,S  1,35055,1,0
+Mk76=Stimulus,S  1,35455,1,0
+Mk77=Stimulus,S  1,35856,1,0
+Mk78=Stimulus,S  1,36256,1,0
+Mk79=Stimulus,S  1,36657,1,0
+Mk80=Stimulus,S  2,37060,1,0
+Mk81=Stimulus,S  1,37461,1,0
+Mk82=Stimulus,S  1,37861,1,0
+Mk83=Stimulus,S  1,38262,1,0
+Mk84=Stimulus,S  1,38662,1,0
+Mk85=Stimulus,S  1,39063,1,0
+Mk86=Stimulus,S  1,39465,1,0
+Mk87=Stimulus,S  1,39865,1,0
+Mk88=Stimulus,S  1,40265,1,0
+Mk89=Stimulus,S  1,40665,1,0
+Mk90=Stimulus,S  2,41065,1,0
