@@ -1,3 +1,8 @@
+1.1.0 2026-12-20
+  - Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (.vhdr/.vmrk/.eeg) format using MOABB develop (commit 11005f45): Rebuilt all 1,060 runs (including SOA 60 ms) across 13 subjects from source BrainVision files without EDF cropping or quantization.
+  - Archived prior v1.0.8 `*_scans.tsv` tables unchanged under `sourcedata/scans-1.0.8/`.
+  - Preserved `sourcedata/`, `Name`, `DatasetDOI`, `License`, `Authors`, `ReferencesAndLinks`, and existing `participants.tsv` entries.
+
 1.0.8 2026-10-16
   - sourcedata: added the .eeg and .vmrk named by each of the 1,060 deposited subjectN/*.vhdr
     headers (2,120 files, 2,648,330,199 bytes), unchanged from the FreiDok release
